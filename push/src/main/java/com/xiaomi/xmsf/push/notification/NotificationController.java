@@ -5,6 +5,7 @@ import static com.xiaomi.push.service.MyNotificationIconHelper.KiB;
 
 import android.annotation.TargetApi;
 import android.app.Notification;
+import android.app.NotificationManager;
 import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
@@ -36,6 +37,8 @@ import com.xiaomi.xmsf.R;
 import com.xiaomi.xmsf.push.utils.Configurations;
 import com.xiaomi.xmsf.push.utils.IconConfigurations;
 import com.xiaomi.xmsf.utils.ColorUtil;
+
+import org.jetbrains.annotations.NotNull;
 
 import top.trumeet.common.utils.CustomConfiguration;
 import top.trumeet.common.utils.ImgUtils;
@@ -173,6 +176,29 @@ public class NotificationController {
         Notification notification = notificationBuilder.build();
         getNotificationManagerEx().notify(
                 packageName, getNotificationTag(packageName), notificationId, notification);
+
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            @NotNull NotificationManager notificationManager = getNotificationManagerEx().yby1306_get_notificationManager();
+            if (notificationManager.canNotifyAsPackage(packageName))// 我可以帮TA发通知吗
+            {
+                String channel_id = metaInfo.extra.get("channel_id");
+                channel_id = channel_id != null ? channel_id : "";
+                notificationBuilder.setChannelId("mipush|" + packageName + "|" + channel_id);
+                Notification notification2 = notificationBuilder.build();
+
+                notificationManager.notifyAsPackage(packageName, getNotificationTag(packageName), notificationId, notification2);
+            }
+
+            if (packageName.equals("com.yhchat.app"))
+                if (notificationManager.canNotifyAsPackage("com.yhchat.canary")) {
+                    notificationBuilder.setChannelId("chat_messages");
+                    Notification notification3 = notificationBuilder.build();
+                    notificationManager.notifyAsPackage("com.yhchat.canary", getNotificationTag(packageName), notificationId, notification3);
+                }
+
+        }
+
         return notification;
     }
 

@@ -1,0 +1,15 @@
+---------------------------- PROCESS STARTED (29420) for package com.yhchat.app ----------------------------
+2026-04-24 18:21:37.327 29420-29420 System.out              com.yhchat.app                       I  null
+2026-04-24 18:21:37.333 29420-29420 System.out              com.yhchat.app                       I  NotificationChannel{mId='MobPush', mName=消息通知, mDescription=, mImportance=3, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibration=[100, 400, 700, 10, 300, 100, 500], mUserLockedFields=0, mUserVisibleTaskShown=false, mVibrationEnabled=true, mShowBadge=true, mDeleted=false, mDeletedTimeMs=-1, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedDefaultApp=false, mOriginalImp=3, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false}
+2026-04-24 18:21:37.334 29420-29420 System.out              com.yhchat.app                       I  id:MobPush
+2026-04-24 18:21:37.334 29420-29420 System.out              com.yhchat.app                       I  name:消息通知
+2026-04-24 18:21:37.334 29420-29420 System.out              com.yhchat.app                       I  importance3
+2026-04-24 18:21:37.335 29420-29420 System.out              com.yhchat.app                       I  description:null
+2026-04-24 18:21:37.335 29420-29420 System.out              com.yhchat.app                       I  group:null
+2026-04-24 18:21:37.337 29420-29420 System.out              com.yhchat.app                       I  NotificationChannel{mId='mipush|com.yhchat.app|117465', mName=云湖消息, mDescription=hasDescription , mImportance=3, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibration=null, mUserLockedFields=0, mUserVisibleTaskShown=false, mVibrationEnabled=true, mShowBadge=true, mDeleted=false, mDeletedTimeMs=-1, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedDefaultApp=false, mOriginalImp=3, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false}
+2026-04-24 18:21:37.337 29420-29420 System.out              com.yhchat.app                       I  id:mipush|com.yhchat.app|117465
+2026-04-24 18:21:37.337 29420-29420 System.out              com.yhchat.app                       I  name:云湖消息
+2026-04-24 18:21:37.338 29420-29420 System.out              com.yhchat.app                       I  importance3
+2026-04-24 18:21:37.338 29420-29420 System.out              com.yhchat.app                       I  description:云湖通知消息
+2026-04-24 18:21:37.338 29420-29420 System.out              com.yhchat.app                       I  group:null
+

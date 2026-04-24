@@ -148,4 +148,7 @@ object NotificationManagerEx {
         }
     }
 
+    fun yby1306_get_notificationManager(): NotificationManager {
+        return notificationManager
+    }
 }
